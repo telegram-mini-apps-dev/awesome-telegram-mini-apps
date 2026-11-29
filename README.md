@@ -105,6 +105,7 @@ They can take advantage of many features out of the box, including seamless auth
 - [PlayDeck](https://playdeckbot.t.me) - The ultimate Telegram game catalog.
 - [Connecton VPN](https://ConnectonBot.t.me) - Fast, anonymous, and user-friendly VPN.
 - [Receipt AI Split](https://t.me/ReceiptAISplit_bot/receiptaisplit) - AI splits restaurant bills in seconds. OCR + GPT-4o Vision, fiscal QR fast-path for Russian receipts, SBP QR for bank transfers, groups support, full RU/EN localization, light/dark themes.
+- [Chainless](https://t.me/chainless_ai?startapp) - Chat with uncensored open models (GLM 5.3, DeepSeek V4.1, Kimi K3.1 Pro) in a native-looking Mini App, plus an OpenAI-compatible API; pay with Stars, crypto or TON Connect.
 
 ## Communities
 
