@@ -106,6 +106,8 @@ They can take advantage of many features out of the box, including seamless auth
 - [Connecton VPN](https://ConnectonBot.t.me) - Fast, anonymous, and user-friendly VPN.
 - [Receipt AI Split](https://t.me/ReceiptAISplit_bot/receiptaisplit) - AI splits restaurant bills in seconds. OCR + GPT-4o Vision, fiscal QR fast-path for Russian receipts, SBP QR for bank transfers, groups support, full RU/EN localization, light/dark themes.
 
+- [IMBA Wallet](https://t.me/imbawallet_bot) - Multi-chain crypto wallet (USDT, TON, BTC) in Telegram with instant virtual Visa & Mastercard cards (Apple Pay & Google Pay), global travel eSIMs, and digital gift cards.
+
 ## Communities
 
 - [Telegram Chat](https://t.me/twa_dev) - Get help from our friendly community.
