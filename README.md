@@ -105,6 +105,7 @@ They can take advantage of many features out of the box, including seamless auth
 - [PlayDeck](https://playdeckbot.t.me) - The ultimate Telegram game catalog.
 - [Connecton VPN](https://ConnectonBot.t.me) - Fast, anonymous, and user-friendly VPN.
 - [Receipt AI Split](https://t.me/ReceiptAISplit_bot/receiptaisplit) - AI splits restaurant bills in seconds. OCR + GPT-4o Vision, fiscal QR fast-path for Russian receipts, SBP QR for bank transfers, groups support, full RU/EN localization, light/dark themes.
+- [GoDuet](https://t.me/Goduet_bot?startapp=ref_catalog_awesome_tma) - Watch party Mini App: synced YouTube, VK Video and direct video links with chat and reactions. Free, works in any browser and on iPhone without App Store ([docs](https://github.com/yacor-dev/goduet-watch-party)).
 
 ## Communities
 
