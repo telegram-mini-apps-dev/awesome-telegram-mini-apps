@@ -105,6 +105,7 @@ They can take advantage of many features out of the box, including seamless auth
 - [PlayDeck](https://playdeckbot.t.me) - The ultimate Telegram game catalog.
 - [Connecton VPN](https://ConnectonBot.t.me) - Fast, anonymous, and user-friendly VPN.
 - [Receipt AI Split](https://t.me/ReceiptAISplit_bot/receiptaisplit) - AI splits restaurant bills in seconds. OCR + GPT-4o Vision, fiscal QR fast-path for Russian receipts, SBP QR for bank transfers, groups support, full RU/EN localization, light/dark themes.
+- [BackPost by Backpack.travel](https://t.me/backpack_travel_bot) - Cross-post once to Telegram, Backpack.travel, blogs, and 11+ social platforms with voice-to-post drafts, photo editor, scheduling, channel reverse sync, and 14-language bot support.
 
 ## Communities
 
