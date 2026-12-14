@@ -71,6 +71,7 @@ They can take advantage of many features out of the box, including seamless auth
 - [Telegram Onboarding Kit](https://github.com/Easterok/telegram-onboarding-kit)
 - [Turborepo-based fullstack monorepo with TON integration](https://github.com/DKeken/turborepo-ton-trpc)
 - [TMA Starter Kit](https://github.com/devflex-pro/tma-starter-kit)
+- [Telegram Serverless Bot & Mini App Starter](https://github.com/SentinelBotsLabs/telegram-serverless-bot) - Free, zero-build starter template for Telegram Serverless (@tgcloud/cli@0.3.0) with verified initData endpoints, KV sessions, and Telegram Stars.
 
 ## Projects
 
