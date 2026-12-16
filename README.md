@@ -105,6 +105,7 @@ They can take advantage of many features out of the box, including seamless auth
 - [PlayDeck](https://playdeckbot.t.me) - The ultimate Telegram game catalog.
 - [Connecton VPN](https://ConnectonBot.t.me) - Fast, anonymous, and user-friendly VPN.
 - [Receipt AI Split](https://t.me/ReceiptAISplit_bot/receiptaisplit) - AI splits restaurant bills in seconds. OCR + GPT-4o Vision, fiscal QR fast-path for Russian receipts, SBP QR for bank transfers, groups support, full RU/EN localization, light/dark themes.
+- [VirtFlowers](https://t.me/virtflowers_bot/vflowers?startapp=c_gh_tma) - Send virtual 3D flower bouquets to any chat and place them on a real table in AR through the phone camera, paid in Telegram Stars ([bot](https://t.me/virtflowers_bot?start=c_gh_tma), [website](https://virtflowers.com)).
 
 ## Communities
 
