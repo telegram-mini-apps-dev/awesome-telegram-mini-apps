@@ -93,6 +93,7 @@ They can take advantage of many features out of the box, including seamless auth
 - [Datetime Picker](https://github.com/Expented/tgdtp) - Date and time picker component.
 - [Python Backend Example](https://github.com/poshl000/telegram-webapp-bot) - Example for using Python for the backend.
 - [MemoCard](https://github.com/kubk/memo-card) - Flashcard app for improving memory with spaced repetition. 
+- [Materiya](https://github.com/dmitriysegov/materiya-telegram-miniapp) - Nail studio booking app with AI try-on on a photo of your hand, Telegram Stars payments and an aiogram bot.
 
 ## Products
 
