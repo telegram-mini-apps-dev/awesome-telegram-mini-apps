@@ -98,6 +98,8 @@ They can take advantage of many features out of the box, including seamless auth
 - [Community](https://community_bot.t.me) - Telegram-native toolset for communities.
 - [Fanton Fantasy Football](https://fantongamebot.t.me)
 - [PlayDeck](https://playdeckbot.t.me) - The ultimate Telegram game catalog.
+- [ListBoard](https://t.me/listboard_bot/app) - Instant CEX & Solana DEX listing alerts, 24h crypto movers, and verified Web3 airdrops.
+
 
 ## Communities
 
