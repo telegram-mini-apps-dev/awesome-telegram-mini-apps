@@ -106,6 +106,8 @@ They can take advantage of many features out of the box, including seamless auth
 - [Connecton VPN](https://ConnectonBot.t.me) - Fast, anonymous, and user-friendly VPN.
 - [Receipt AI Split](https://t.me/ReceiptAISplit_bot/receiptaisplit) - AI splits restaurant bills in seconds. OCR + GPT-4o Vision, fiscal QR fast-path for Russian receipts, SBP QR for bank transfers, groups support, full RU/EN localization, light/dark themes.
 
+- [TeleFindr](https://TeleFindrBot.t.me) - Multilingual AI search engine and fake-subscriber auditor for 3.1M+ public Telegram channels, groups, and cloud files.
+
 ## Communities
 
 - [Telegram Chat](https://t.me/twa_dev) - Get help from our friendly community.
