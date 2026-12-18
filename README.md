@@ -93,6 +93,7 @@ They can take advantage of many features out of the box, including seamless auth
 - [Datetime Picker](https://github.com/Expented/tgdtp) - Date and time picker component.
 - [Python Backend Example](https://github.com/poshl000/telegram-webapp-bot) - Example for using Python for the backend.
 - [MemoCard](https://github.com/kubk/memo-card) - Flashcard app for improving memory with spaced repetition. 
+- [MIREDE Training](https://t.me/HockeyLabTrenbot) - Hockey off-ice training app: voice coach guides timed workouts (warmup, drills, rest, cooldown) with exercise videos, age-based plans, streaks and progress.. 
 
 ## Products
 
@@ -103,7 +104,7 @@ They can take advantage of many features out of the box, including seamless auth
 - [Community](https://community_bot.t.me) - Telegram-native toolset for communities.
 - [Fanton Fantasy Football](https://fantongamebot.t.me)
 - [PlayDeck](https://playdeckbot.t.me) - The ultimate Telegram game catalog.
-- [Connecton VPN](https://ConnectonBot.t.me) - Fast, anonymous, and user-friendly VPN.
+- [Connector VPN](https://ConnectonBot.t.me) - Fast, anonymous, and user-friendly VPN.
 - [Receipt AI Split](https://t.me/ReceiptAISplit_bot/receiptaisplit) - AI splits restaurant bills in seconds. OCR + GPT-4o Vision, fiscal QR fast-path for Russian receipts, SBP QR for bank transfers, groups support, full RU/EN localization, light/dark themes.
 
 ## Communities
