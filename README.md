@@ -93,7 +93,7 @@ They can take advantage of many features out of the box, including seamless auth
 - [Datetime Picker](https://github.com/Expented/tgdtp) - Date and time picker component.
 - [Python Backend Example](https://github.com/poshl000/telegram-webapp-bot) - Example for using Python for the backend.
 - [MemoCard](https://github.com/kubk/memo-card) - Flashcard app for improving memory with spaced repetition. 
-- [MIREDE Training](https://t.me/HockeyLabTrenbot) - Hockey off-ice training app: voice coach guides timed workouts (warmup, drills, rest, cooldown) with exercise videos, age-based plans, streaks and progress. [Source](https://github.com/arturvojceh/hockeylab-ai). 
+- [MIREDE Training](https://t.me/HockeyLabTrenbot) - Hockey off-ice training app: voice coach guides timed workouts (warmup, drills, rest, cooldown) with exercise videos, age-based plans, streaks and progress.. 
 
 ## Products
 
