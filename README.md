@@ -105,6 +105,7 @@ They can take advantage of many features out of the box, including seamless auth
 - [PlayDeck](https://playdeckbot.t.me) - The ultimate Telegram game catalog.
 - [Connecton VPN](https://ConnectonBot.t.me) - Fast, anonymous, and user-friendly VPN.
 - [Receipt AI Split](https://t.me/ReceiptAISplit_bot/receiptaisplit) - AI splits restaurant bills in seconds. OCR + GPT-4o Vision, fiscal QR fast-path for Russian receipts, SBP QR for bank transfers, groups support, full RU/EN localization, light/dark themes.
+- [NanoVeo 4K AI Studio](https://t.me/VeoBananaAI_bot) - Generate and edit 2K/4K AI images and 3–15s videos with synchronized audio inside a 6-language Telegram Mini App with free trial and multi-chain USDT/USDC checkout.
 
 ## Communities
 
