@@ -92,7 +92,8 @@ They can take advantage of many features out of the box, including seamless auth
 - [aiogram-aiohttp Example](https://github.com/abdullaev388/Telegram-Web-App) - Example for developing using aiogram and aiohttp.
 - [Datetime Picker](https://github.com/Expented/tgdtp) - Date and time picker component.
 - [Python Backend Example](https://github.com/poshl000/telegram-webapp-bot) - Example for using Python for the backend.
-- [MemoCard](https://github.com/kubk/memo-card) - Flashcard app for improving memory with spaced repetition. 
+- [MemoCard](https://github.com/kubk/memo-card) - Flashcard app for improving memory with spaced repetition.
+- [Nova Miner](https://t.me/NovaMinerRadmanBot) - Earn NOVA, complete missions, play mini-games, climb the leaderboard and join gift events. NOVA are in-app points; gift events run only when announced and funded. 
 
 ## Products
 
