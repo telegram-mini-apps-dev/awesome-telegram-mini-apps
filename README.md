@@ -71,6 +71,7 @@ They can take advantage of many features out of the box, including seamless auth
 - [Telegram Onboarding Kit](https://github.com/Easterok/telegram-onboarding-kit)
 - [Turborepo-based fullstack monorepo with TON integration](https://github.com/DKeken/turborepo-ton-trpc)
 - [TMA Starter Kit](https://github.com/devflex-pro/tma-starter-kit)
+- [Telegram Mini App Template](https://github.com/LNX-USER/telegram-mini-app-template) - Django, React and aiogram 3 starter with a demo shop, card, Stars and TON payments, and a local Telegram emulator that needs no bot token.
 
 ## Projects
 
